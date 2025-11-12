@@ -1,0 +1,7 @@
+{
+  "name": "Dua & Sunnah",
+  "description": "An application to browse prophetic supplications and authentic hadiths with interactive tools, designed to provide a spiritual and visually beautiful experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
